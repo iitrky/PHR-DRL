@@ -1,0 +1,20 @@
+pos@3.0 {'hof_per_min': 0.01, 'pp_ratio': 0.051, 'interruption_ms_per_s': 5.605, 'thr_mbps': 8.931}
+pos@10.0 {'hof_per_min': 0.007, 'pp_ratio': 0.051, 'interruption_ms_per_s': 6.008, 'thr_mbps': 8.883}
+pos@20.0 {'hof_per_min': 0.027, 'pp_ratio': 0.056, 'interruption_ms_per_s': 6.485, 'thr_mbps': 8.87}
+map@0.0 {'hof_per_min': 0.01, 'pp_ratio': 0.051, 'interruption_ms_per_s': 5.605, 'thr_mbps': 8.931}
+map@3.0 {'hof_per_min': 0.007, 'pp_ratio': 0.054, 'interruption_ms_per_s': 5.845, 'thr_mbps': 8.744}
+map@6.0 {'hof_per_min': 0.028, 'pp_ratio': 0.057, 'interruption_ms_per_s': 6.507, 'thr_mbps': 8.594}
+map@9.0 {'hof_per_min': 0.047, 'pp_ratio': 0.06, 'interruption_ms_per_s': 7.191, 'thr_mbps': 8.565}
+cells@25 {'hof_per_min': 0.007, 'pp_ratio': 0.067, 'interruption_ms_per_s': 5.29, 'thr_mbps': 6.94}
+Pred-CHO cells@25 {'hof_per_min': 0.07, 'pp_ratio': 0.098, 'interruption_ms_per_s': 5.017, 'thr_mbps': 6.975}
+cells@40 {'hof_per_min': 0.01, 'pp_ratio': 0.051, 'interruption_ms_per_s': 5.605, 'thr_mbps': 8.931}
+Pred-CHO cells@40 {'hof_per_min': 0.035, 'pp_ratio': 0.076, 'interruption_ms_per_s': 4.969, 'thr_mbps': 9.032}
+cells@60 {'hof_per_min': 0.013, 'pp_ratio': 0.04, 'interruption_ms_per_s': 5.644, 'thr_mbps': 9.766}
+Pred-CHO cells@60 {'hof_per_min': 0.06, 'pp_ratio': 0.059, 'interruption_ms_per_s': 5.472, 'thr_mbps': 9.785}
+load@0.2-0.7 {'hof_per_min': 0.01, 'pp_ratio': 0.051, 'interruption_ms_per_s': 5.605, 'thr_mbps': 8.931}
+Pred-CHO load@0.2-0.7 {'hof_per_min': 0.035, 'pp_ratio': 0.076, 'interruption_ms_per_s': 4.969, 'thr_mbps': 9.032}
+load@0.5-0.9 {'hof_per_min': 0.148, 'pp_ratio': 0.057, 'interruption_ms_per_s': 6.462, 'thr_mbps': 4.967}
+Pred-CHO load@0.5-0.9 {'hof_per_min': 0.2, 'pp_ratio': 0.076, 'interruption_ms_per_s': 5.783, 'thr_mbps': 5.066}
+Pred-CHO map@3.0 {'hof_per_min': 0.075, 'pp_ratio': 0.084, 'interruption_ms_per_s': 5.247, 'thr_mbps': 8.979}
+Pred-CHO map@6.0 {'hof_per_min': 0.215, 'pp_ratio': 0.089, 'interruption_ms_per_s': 5.982, 'thr_mbps': 8.865}
+Pred-CHO map@9.0 {'hof_per_min': 0.515, 'pp_ratio': 0.086, 'interruption_ms_per_s': 7.413, 'thr_mbps': 8.717}

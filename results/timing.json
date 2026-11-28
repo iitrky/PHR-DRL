@@ -1,0 +1,12 @@
+{
+ "PHR-DRL-C2": {
+  "decision_ms": 1.2920659999053896,
+  "forecast_ms": 1.1192975000540173,
+  "params": 21260
+ },
+ "UAP-DRL": {
+  "decision_ms": 1.2701979999292234,
+  "forecast_ms": 1.0985999999775231,
+  "params": 20615
+ }
+}

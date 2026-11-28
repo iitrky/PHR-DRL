@@ -1,0 +1,48 @@
+3 hof_per_min CHO 0.003 vs 0.003 p=1 p_holm=1 rb=-0.33
+3 hof_per_min Pred-CHO 0.003 vs 0.000 p=0.32 p_holm=1 rb=+1.00
+3 hof_per_min A3-MRO 0.003 vs 0.077 p=0.0015 p_holm=0.0093 rb=-0.92
+3 hof_per_min PHR-DRL 0.003 vs 0.001 p=0.65 p_holm=1 rb=+0.33
+3 hof_per_min PHR-DRL-C (v1) 0.003 vs 0.001 p=0.32 p_holm=1 rb=+1.00
+3 hof_per_min Forecast-driven C2 0.003 vs 0.002 p=0.32 p_holm=1 rb=+1.00
+3 pp_ratio CHO 0.007 vs 0.000 p=0.0022 p_holm=0.0089 rb=+1.00
+3 pp_ratio Pred-CHO 0.007 vs 0.227 p=3.1e-05 p_holm=0.00018 rb=-1.00
+3 pp_ratio A3-MRO 0.007 vs 0.000 p=0.0022 p_holm=0.0089 rb=+1.00
+3 pp_ratio PHR-DRL 0.007 vs 0.014 p=0.039 p_holm=0.077 rb=-0.59
+3 pp_ratio PHR-DRL-C (v1) 0.007 vs 0.171 p=3.1e-05 p_holm=0.00018 rb=-1.00
+3 pp_ratio Forecast-driven C2 0.007 vs 0.009 p=0.35 p_holm=0.35 rb=-0.28
+3 interruption_ms_per_s CHO 0.940 vs 0.237 p=3.1e-05 p_holm=0.00018 rb=+1.00
+3 interruption_ms_per_s Pred-CHO 0.940 vs 0.519 p=3.1e-05 p_holm=0.00018 rb=+1.00
+3 interruption_ms_per_s A3-MRO 0.940 vs 0.846 p=0.43 p_holm=0.87 rb=+0.24
+3 interruption_ms_per_s PHR-DRL 0.940 vs 0.908 p=0.71 p_holm=0.87 rb=+0.12
+3 interruption_ms_per_s PHR-DRL-C (v1) 0.940 vs 0.766 p=0.001 p_holm=0.003 rb=+0.87
+3 interruption_ms_per_s Forecast-driven C2 0.940 vs 1.027 p=0.00058 p_holm=0.0023 rb=-0.90
+3 thr_mbps CHO 9.232 vs 9.073 p=0.21 p_holm=0.58 rb=+0.37
+3 thr_mbps Pred-CHO 9.232 vs 9.297 p=0.4 p_holm=0.58 rb=-0.25
+3 thr_mbps A3-MRO 9.232 vs 8.906 p=0.018 p_holm=0.11 rb=+0.66
+3 thr_mbps PHR-DRL 9.232 vs 9.371 p=0.14 p_holm=0.58 rb=-0.43
+3 thr_mbps PHR-DRL-C (v1) 9.232 vs 9.241 p=0.18 p_holm=0.58 rb=+0.40
+3 thr_mbps Forecast-driven C2 9.232 vs 9.260 p=0.058 p_holm=0.29 rb=-0.54
+60 hof_per_min CHO 0.001 vs 0.213 p=0.00064 p_holm=0.0032 rb=-1.00
+60 hof_per_min Pred-CHO 0.001 vs 0.038 p=0.0099 p_holm=0.03 rb=-0.96
+60 hof_per_min A3-MRO 0.001 vs 0.292 p=0.00043 p_holm=0.0026 rb=-1.00
+60 hof_per_min PHR-DRL 0.001 vs 0.059 p=0.0014 p_holm=0.0058 rb=-1.00
+60 hof_per_min PHR-DRL-C (v1) 0.001 vs 0.003 p=0.26 p_holm=0.26 rb=-0.40
+60 hof_per_min Forecast-driven C2 0.001 vs 0.009 p=0.015 p_holm=0.03 rb=-1.00
+60 pp_ratio CHO 0.044 vs 0.040 p=0.14 p_holm=0.29 rb=+0.43
+60 pp_ratio Pred-CHO 0.044 vs 0.079 p=3.1e-05 p_holm=0.00018 rb=-1.00
+60 pp_ratio A3-MRO 0.044 vs 0.056 p=0.001 p_holm=0.004 rb=-0.87
+60 pp_ratio PHR-DRL 0.044 vs 0.044 p=1 p_holm=1 rb=+0.00
+60 pp_ratio PHR-DRL-C (v1) 0.044 vs 0.083 p=3.1e-05 p_holm=0.00018 rb=-1.00
+60 pp_ratio Forecast-driven C2 0.044 vs 0.052 p=0.0017 p_holm=0.005 rb=-0.84
+60 interruption_ms_per_s CHO 5.915 vs 5.338 p=0.0021 p_holm=0.0021 rb=+0.82
+60 interruption_ms_per_s Pred-CHO 5.915 vs 5.075 p=3.1e-05 p_holm=0.00018 rb=+1.00
+60 interruption_ms_per_s A3-MRO 5.915 vs 17.995 p=3.1e-05 p_holm=0.00018 rb=-1.00
+60 interruption_ms_per_s PHR-DRL 5.915 vs 11.747 p=3.1e-05 p_holm=0.00018 rb=-1.00
+60 interruption_ms_per_s PHR-DRL-C (v1) 5.915 vs 5.437 p=3.1e-05 p_holm=0.00018 rb=+1.00
+60 interruption_ms_per_s Forecast-driven C2 5.915 vs 5.575 p=3.1e-05 p_holm=0.00018 rb=+1.00
+60 thr_mbps CHO 8.916 vs 8.543 p=0.00076 p_holm=0.0046 rb=+0.88
+60 thr_mbps Pred-CHO 8.916 vs 8.793 p=0.13 p_holm=0.52 rb=+0.44
+60 thr_mbps A3-MRO 8.916 vs 8.750 p=0.051 p_holm=0.25 rb=+0.56
+60 thr_mbps PHR-DRL 8.916 vs 8.919 p=0.9 p_holm=0.9 rb=-0.04
+60 thr_mbps PHR-DRL-C (v1) 8.916 vs 8.791 p=0.16 p_holm=0.52 rb=+0.41
+60 thr_mbps Forecast-driven C2 8.916 vs 8.827 p=0.35 p_holm=0.7 rb=+0.28

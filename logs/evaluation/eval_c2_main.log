@@ -1,0 +1,8 @@
+PHR-DRL-C2 3 thr_mb=9.200±0.533 hof_pe=0.003±0.007 pp_rat=0.010±0.004 interr=1.106±0.143 ho_lat=52.294±0.299 res_ov=0.002±0.000 ho_rat=0.090±0.011
+PHR-DRL-C2 30 thr_mb=9.286±0.194 hof_pe=0.002±0.003 pp_rat=0.021±0.003 interr=3.092±0.084 ho_lat=52.129±0.077 res_ov=0.009±0.000 ho_rat=0.255±0.007
+PHR-DRL-C2 60 thr_mb=8.931±0.189 hof_pe=0.010±0.009 pp_rat=0.051±0.004 interr=5.605±0.150 ho_lat=52.838±0.105 res_ov=0.018±0.000 ho_rat=0.435±0.010
+PHR-DRL-C2 120 thr_mb=8.549±0.132 hof_pe=0.090±0.031 pp_rat=0.085±0.004 interr=12.811±0.405 ho_lat=56.659±0.201 res_ov=0.033±0.000 ho_rat=0.757±0.016
+DQN-tuned CHO 3 thr_mb=9.185±0.541 hof_pe=0.005±0.005 pp_rat=0.011±0.003 interr=1.042±0.125 ho_lat=52.359±0.250 res_ov=0.003±0.000 ho_rat=0.084±0.009
+DQN-tuned CHO 30 thr_mb=9.204±0.190 hof_pe=0.000±0.000 pp_rat=0.017±0.002 interr=3.153±0.089 ho_lat=52.164±0.046 res_ov=0.004±0.000 ho_rat=0.259±0.007
+DQN-tuned CHO 60 thr_mb=9.052±0.169 hof_pe=0.000±0.000 pp_rat=0.042±0.003 interr=5.983±0.140 ho_lat=52.395±0.058 res_ov=0.005±0.000 ho_rat=0.483±0.011
+DQN-tuned CHO 120 thr_mb=8.680±0.133 hof_pe=0.012±0.009 pp_rat=0.078±0.004 interr=11.297±0.209 ho_lat=52.837±0.071 res_ov=0.007±0.000 ho_rat=0.880±0.016

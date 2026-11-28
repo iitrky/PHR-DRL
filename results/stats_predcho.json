@@ -1,0 +1,10 @@
+{
+ "60_hof_per_min": 0.453125,
+ "60_thr_mbps": 0.84375,
+ "60_pp_ratio": 0.0078125,
+ "60_interruption_ms_per_s": 0.0078125,
+ "120_hof_per_min": 0.0078125,
+ "120_thr_mbps": 0.4609375,
+ "120_pp_ratio": 0.0234375,
+ "120_interruption_ms_per_s": 0.0078125
+}

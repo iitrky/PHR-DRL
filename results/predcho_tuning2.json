@@ -1,0 +1,119 @@
+[
+ {
+  "hom": 5.0,
+  "ttt": 0.16,
+  "guard": null,
+  "hof_per_min": 2.5874999999999995,
+  "thr_mbps": 8.596707655010626,
+  "pp_ratio": 0.0474316676815439,
+  "interruption_ms_per_s": 15.990000000000014
+ },
+ {
+  "hom": 5.0,
+  "ttt": 0.32,
+  "guard": null,
+  "hof_per_min": 3.2849999999999997,
+  "thr_mbps": 8.382822389877923,
+  "pp_ratio": 0.02357232007562932,
+  "interruption_ms_per_s": 18.82350000000003
+ },
+ {
+  "hom": 6.0,
+  "ttt": 0.16,
+  "guard": null,
+  "hof_per_min": 2.5275,
+  "thr_mbps": 8.546295394357323,
+  "pp_ratio": 0.0404868091466524,
+  "interruption_ms_per_s": 15.508500000000012
+ },
+ {
+  "hom": 6.0,
+  "ttt": 0.32,
+  "guard": null,
+  "hof_per_min": 3.5325,
+  "thr_mbps": 8.292435938841855,
+  "pp_ratio": 0.01861594911940572,
+  "interruption_ms_per_s": 19.88400000000004
+ },
+ {
+  "hom": 2.0,
+  "ttt": 0.04,
+  "guard": 0.0,
+  "hof_per_min": 0.2175,
+  "thr_mbps": 8.987943277824701,
+  "pp_ratio": 0.08148180569391017,
+  "interruption_ms_per_s": 5.215499999999981
+ },
+ {
+  "hom": 2.0,
+  "ttt": 0.08,
+  "guard": 0.0,
+  "hof_per_min": 0.405,
+  "thr_mbps": 8.895841551428136,
+  "pp_ratio": 0.05524479247463504,
+  "interruption_ms_per_s": 5.627999999999982
+ },
+ {
+  "hom": 2.0,
+  "ttt": 0.16,
+  "guard": 0.0,
+  "hof_per_min": 1.2599999999999998,
+  "thr_mbps": 8.702296478860609,
+  "pp_ratio": 0.03746849355979428,
+  "interruption_ms_per_s": 9.385499999999979
+ },
+ {
+  "hom": 3.0,
+  "ttt": 0.04,
+  "guard": 0.0,
+  "hof_per_min": 0.23249999999999998,
+  "thr_mbps": 8.95583603313562,
+  "pp_ratio": 0.062019968226835163,
+  "interruption_ms_per_s": 4.976999999999984
+ },
+ {
+  "hom": 3.0,
+  "ttt": 0.08,
+  "guard": 0.0,
+  "hof_per_min": 0.48,
+  "thr_mbps": 8.85084602463975,
+  "pp_ratio": 0.04924580878141622,
+  "interruption_ms_per_s": 5.861999999999981
+ },
+ {
+  "hom": 3.0,
+  "ttt": 0.16,
+  "guard": 0.0,
+  "hof_per_min": 1.3275000000000001,
+  "thr_mbps": 8.665014555779004,
+  "pp_ratio": 0.03295565190362759,
+  "interruption_ms_per_s": 9.56999999999998
+ },
+ {
+  "hom": 4.0,
+  "ttt": 0.04,
+  "guard": 0.0,
+  "hof_per_min": 0.23249999999999998,
+  "thr_mbps": 8.915905021479082,
+  "pp_ratio": 0.051488386255430216,
+  "interruption_ms_per_s": 4.816499999999987
+ },
+ {
+  "hom": 4.0,
+  "ttt": 0.08,
+  "guard": 0.0,
+  "hof_per_min": 0.5325,
+  "thr_mbps": 8.805421190900454,
+  "pp_ratio": 0.04066538341806154,
+  "interruption_ms_per_s": 5.94899999999998
+ },
+ {
+  "hom": 4.0,
+  "ttt": 0.16,
+  "guard": 0.0,
+  "hof_per_min": 1.455,
+  "thr_mbps": 8.607853323789396,
+  "pp_ratio": 0.027151029760269833,
+  "interruption_ms_per_s": 10.064999999999984
+ }
+]

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "PHR-DRL: Deep Reinforcement Learning Enhanced Proactive Handover and Resource Reservation for Ultra Dense 5G Networks"
+type: software
+license: MIT
+version: 1.0.0
+date-released: 2026-11-28
+authors:
+  - family-names: "Arul Dalton"
+    given-names: "G."
+    orcid: "https://orcid.org/0000-0002-5981-7176"
+    affiliation: "Saveetha Engineering College, Chennai, India"
+  - family-names: "Marisargunam"
+    given-names: "S."
+    orcid: "https://orcid.org/0009-0008-5157-2048"
+    affiliation: "Saveetha Engineering College, Chennai, India"
+repository-code: "https://github.com/[account]/PHR-DRL"
+preferred-citation:
+  type: article
+  title: "Deep Reinforcement Learning Enhanced Proactive Handover and Resource Reservation for Ultra Dense 5G Networks"
+  authors:
+    - family-names: "Arul Dalton"
+      given-names: "G."
+    - family-names: "Marisargunam"
+      given-names: "S."
+  journal: "IETE Journal of Research"
+  year: 2026

@@ -1,0 +1,4 @@
+cells@25 {'hof_per_min': 0.002, 'pp_ratio': 0.054, 'interruption_ms_per_s': 5.845, 'thr_mbps': 7.108}
+cells@60 {'hof_per_min': 0.002, 'pp_ratio': 0.035, 'interruption_ms_per_s': 6.028, 'thr_mbps': 9.687}
+load@0.5-0.9 {'hof_per_min': 0.033, 'pp_ratio': 0.048, 'interruption_ms_per_s': 6.48, 'thr_mbps': 5.061}
+pos@20.0 {'hof_per_min': 0.0, 'pp_ratio': 0.044, 'interruption_ms_per_s': 5.997, 'thr_mbps': 8.965}

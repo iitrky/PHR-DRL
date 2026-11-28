@@ -1,0 +1,53 @@
+PHR-DRL-C2 {3: {'hof_per_min': 0.003, 'pp_ratio': 0.01, 'interruption_ms_per_s': 1.106, 'thr_mbps': 9.2, 'res_overhead': 0.002}, 60: {'hof_per_min': 0.01, 'pp_ratio': 0.051, 'interruption_ms_per_s': 5.605, 'thr_mbps': 8.931, 'res_overhead': 0.018}, 120: {'hof_per_min': 0.09, 'pp_ratio': 0.085, 'interruption_ms_per_s': 12.811, 'thr_mbps': 8.549, 'res_overhead': 0.033}}
+C2_wo_return_margin {3: {'hof_per_min': 0.002, 'pp_ratio': 0.085, 'interruption_ms_per_s': 0.552, 'thr_mbps': 9.16, 'res_overhead': 0.007}, 60: {'hof_per_min': 0.01, 'pp_ratio': 0.067, 'interruption_ms_per_s': 5.39, 'thr_mbps': 8.951, 'res_overhead': 0.019}, 120: {'hof_per_min': 0.083, 'pp_ratio': 0.102, 'interruption_ms_per_s': 12.491, 'thr_mbps': 8.53, 'res_overhead': 0.035}}
+C2_wo_PP_multiplier {3: {'hof_per_min': 0.005, 'pp_ratio': 0.012, 'interruption_ms_per_s': 0.979, 'thr_mbps': 9.187, 'res_overhead': 0.003}, 60: {'hof_per_min': 0.003, 'pp_ratio': 0.049, 'interruption_ms_per_s': 5.46, 'thr_mbps': 9.0, 'res_overhead': 0.018}, 120: {'hof_per_min': 0.127, 'pp_ratio': 0.086, 'interruption_ms_per_s': 13.146, 'thr_mbps': 8.469, 'res_overhead': 0.033}}
+C2_wo_reservation {3: {'hof_per_min': 0.007, 'pp_ratio': 0.002, 'interruption_ms_per_s': 1.028, 'thr_mbps': 9.296, 'res_overhead': 0.0}, 60: {'hof_per_min': 0.163, 'pp_ratio': 0.031, 'interruption_ms_per_s': 16.328, 'thr_mbps': 9.043, 'res_overhead': 0.0}, 120: {'hof_per_min': 0.245, 'pp_ratio': 0.077, 'interruption_ms_per_s': 30.886, 'thr_mbps': 8.659, 'res_overhead': 0.0}}
+DQN-tuned_CHO {3: {'hof_per_min': 0.005, 'pp_ratio': 0.011, 'interruption_ms_per_s': 1.042, 'thr_mbps': 9.185, 'res_overhead': 0.003}, 60: {'hof_per_min': 0.0, 'pp_ratio': 0.042, 'interruption_ms_per_s': 5.983, 'thr_mbps': 9.052, 'res_overhead': 0.005}, 120: {'hof_per_min': 0.012, 'pp_ratio': 0.078, 'interruption_ms_per_s': 11.297, 'thr_mbps': 8.68, 'res_overhead': 0.007}}
+C2_wo_return_margin 3 hof_per_min 0.003 0.002 p= 1.0
+C2_wo_return_margin 3 pp_ratio 0.01 0.085 p= 0.0078
+C2_wo_return_margin 3 interruption_ms_per_s 1.106 0.552 p= 0.0078
+C2_wo_return_margin 3 thr_mbps 9.2 9.16 p= 0.1094
+C2_wo_return_margin 60 hof_per_min 0.01 0.01 p= 1.0
+C2_wo_return_margin 60 pp_ratio 0.051 0.067 p= 0.0078
+C2_wo_return_margin 60 interruption_ms_per_s 5.605 5.39 p= 0.0391
+C2_wo_return_margin 60 thr_mbps 8.931 8.951 p= 0.8438
+C2_wo_return_margin 120 hof_per_min 0.09 0.083 p= 0.7266
+C2_wo_return_margin 120 pp_ratio 0.085 0.102 p= 0.0078
+C2_wo_return_margin 120 interruption_ms_per_s 12.811 12.491 p= 0.0391
+C2_wo_return_margin 120 thr_mbps 8.549 8.53 p= 0.9453
+C2_wo_PP_multiplier 3 hof_per_min 0.003 0.005 p= 1.0
+C2_wo_PP_multiplier 3 pp_ratio 0.01 0.012 p= 0.1094
+C2_wo_PP_multiplier 3 interruption_ms_per_s 1.106 0.979 p= 0.0078
+C2_wo_PP_multiplier 3 thr_mbps 9.2 9.187 p= 0.25
+C2_wo_PP_multiplier 60 hof_per_min 0.01 0.003 p= 0.3438
+C2_wo_PP_multiplier 60 pp_ratio 0.051 0.049 p= 0.3828
+C2_wo_PP_multiplier 60 interruption_ms_per_s 5.605 5.46 p= 0.0234
+C2_wo_PP_multiplier 60 thr_mbps 8.931 9.0 p= 0.5469
+C2_wo_PP_multiplier 120 hof_per_min 0.09 0.127 p= 0.125
+C2_wo_PP_multiplier 120 pp_ratio 0.085 0.086 p= 0.9453
+C2_wo_PP_multiplier 120 interruption_ms_per_s 12.811 13.146 p= 0.1953
+C2_wo_PP_multiplier 120 thr_mbps 8.549 8.469 p= 0.0781
+C2_wo_reservation 3 hof_per_min 0.003 0.007 p= 1.0
+C2_wo_reservation 3 pp_ratio 0.01 0.002 p= 0.0078
+C2_wo_reservation 3 interruption_ms_per_s 1.106 1.028 p= 0.25
+C2_wo_reservation 3 thr_mbps 9.2 9.296 p= 0.3125
+C2_wo_reservation 60 hof_per_min 0.01 0.163 p= 0.0078
+C2_wo_reservation 60 pp_ratio 0.051 0.031 p= 0.0078
+C2_wo_reservation 60 interruption_ms_per_s 5.605 16.328 p= 0.0078
+C2_wo_reservation 60 thr_mbps 8.931 9.043 p= 0.4609
+C2_wo_reservation 120 hof_per_min 0.09 0.245 p= 0.0078
+C2_wo_reservation 120 pp_ratio 0.085 0.077 p= 0.0078
+C2_wo_reservation 120 interruption_ms_per_s 12.811 30.886 p= 0.0078
+C2_wo_reservation 120 thr_mbps 8.549 8.659 p= 0.25
+DQN-tuned_CHO 3 hof_per_min 0.003 0.005 p= 1.0
+DQN-tuned_CHO 3 pp_ratio 0.01 0.011 p= 0.8438
+DQN-tuned_CHO 3 interruption_ms_per_s 1.106 1.042 p= 0.0781
+DQN-tuned_CHO 3 thr_mbps 9.2 9.185 p= 0.1953
+DQN-tuned_CHO 60 hof_per_min 0.01 0.0 p= 0.125
+DQN-tuned_CHO 60 pp_ratio 0.051 0.042 p= 0.0547
+DQN-tuned_CHO 60 interruption_ms_per_s 5.605 5.983 p= 0.0078
+DQN-tuned_CHO 60 thr_mbps 8.931 9.052 p= 0.1953
+DQN-tuned_CHO 120 hof_per_min 0.09 0.012 p= 0.0156
+DQN-tuned_CHO 120 pp_ratio 0.085 0.078 p= 0.0234
+DQN-tuned_CHO 120 interruption_ms_per_s 12.811 11.297 p= 0.0078
+DQN-tuned_CHO 120 thr_mbps 8.549 8.68 p= 0.0156

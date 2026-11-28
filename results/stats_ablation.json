@@ -1,0 +1,62 @@
+{
+ "wo_prediction@60": {
+  "hof_per_min": 0.0078125,
+  "thr_mbps": 0.0078125,
+  "pp_ratio": 0.3828125,
+  "interruption_ms_per_s": 0.0078125
+ },
+ "wo_anchoring@60": {
+  "hof_per_min": 0.046875,
+  "thr_mbps": 0.0078125,
+  "pp_ratio": 0.0234375,
+  "interruption_ms_per_s": 0.1484375
+ },
+ "wo_reservation@60": {
+  "hof_per_min": 0.109375,
+  "thr_mbps": 1.0,
+  "pp_ratio": 0.015625,
+  "interruption_ms_per_s": 0.0078125
+ },
+ "wo_uncertainty@60": {
+  "hof_per_min": 0.625,
+  "thr_mbps": 0.546875,
+  "pp_ratio": 0.84375,
+  "interruption_ms_per_s": 0.25
+ },
+ "wo_Lagrangian@60": {
+  "hof_per_min": 0.7890625,
+  "thr_mbps": 0.640625,
+  "pp_ratio": 0.1484375,
+  "interruption_ms_per_s": 0.015625
+ },
+ "wo_prediction@120": {
+  "hof_per_min": 0.0078125,
+  "thr_mbps": 0.0078125,
+  "pp_ratio": 0.0078125,
+  "interruption_ms_per_s": 0.0078125
+ },
+ "wo_anchoring@120": {
+  "hof_per_min": 0.0078125,
+  "thr_mbps": 0.015625,
+  "pp_ratio": 0.25,
+  "interruption_ms_per_s": 0.0078125
+ },
+ "wo_reservation@120": {
+  "hof_per_min": 0.0078125,
+  "thr_mbps": 0.3125,
+  "pp_ratio": 0.0078125,
+  "interruption_ms_per_s": 0.0078125
+ },
+ "wo_uncertainty@120": {
+  "hof_per_min": 0.4453125,
+  "thr_mbps": 0.546875,
+  "pp_ratio": 0.546875,
+  "interruption_ms_per_s": 0.9453125
+ },
+ "wo_Lagrangian@120": {
+  "hof_per_min": 1.0,
+  "thr_mbps": 0.3828125,
+  "pp_ratio": 0.0234375,
+  "interruption_ms_per_s": 0.0546875
+ }
+}
