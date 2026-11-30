@@ -14,7 +14,7 @@ authors:
     given-names: "S."
     orcid: "https://orcid.org/0009-0008-5157-2048"
     affiliation: "Saveetha Engineering College, Chennai, India"
-repository-code: "https://github.com/[account]/PHR-DRL"
+repository-code: "https://github.com/iitrky/PHR-DRL"
 preferred-citation:
   type: article
   title: "Deep Reinforcement Learning Enhanced Proactive Handover and Resource Reservation for Ultra Dense 5G Networks"

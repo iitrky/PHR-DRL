@@ -36,7 +36,7 @@ between 30 and 120 km/h. Removing the forecast *lowers* failures in the configur
 Requirements: Python 3.10 or newer, NumPy, SciPy, Matplotlib. No GPU and no deep-learning framework.
 
 ```bash
-git clone https://github.com/[account]/PHR-DRL.git
+git clone https://github.com/iitrky/PHR-DRL.git
 cd PHR-DRL
 pip install -r requirements.txt
 python quick_check.py          # about 30 s: re-runs PHR-DRL-C vs CHO at 60 km/h with the released models
