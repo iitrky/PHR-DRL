@@ -5,7 +5,7 @@
 Reference implementation, simulation sandbox, trained models and raw results for the manuscript
 
 > G. Arul Dalton and S. Marisargunam, "Deep Reinforcement Learning Enhanced Proactive Handover and Resource
-> Reservation for Ultra Dense 5G Networks," submitted to IETE Journal of Research, 2026.
+> Reservation for Ultra Dense 5G Networks," submitted to Wireless Personal Communication, 2026.
 
 Everything needed to check the paper is in this repository: the 5G ultra-dense network simulator, all
 agents and baselines, the 45 trained models, every raw result file, the training and evaluation logs,
@@ -183,7 +183,7 @@ If you use this code, please cite the paper (details to be updated after publica
 @article{phrdrl2026,
   author  = {G. Arul Dalton and S. Marisargunam},
   title   = {Deep Reinforcement Learning Enhanced Proactive Handover and Resource Reservation for Ultra Dense 5G Networks},
-  journal = {IETE Journal of Research},
+  journal = {Wireless Personal Communication},
   year    = {2026},
   note    = {Under review}
 }
