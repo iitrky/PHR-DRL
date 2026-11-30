@@ -3,7 +3,8 @@ message: "If you use this software, please cite the paper below."
 title: "PHR-DRL: Deep Reinforcement Learning Enhanced Proactive Handover and Resource Reservation for Ultra Dense 5G Networks"
 type: software
 license: MIT
-version: 1.0.0
+version: V1.4.0
+doi: "10.5281/zenodo.24671540"
 date-released: 2026-11-28
 authors:
   - family-names: "Arul Dalton"

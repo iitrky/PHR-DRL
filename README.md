@@ -1,5 +1,7 @@
 # PHR-DRL: Deep Reinforcement Learning Enhanced Proactive Handover and Resource Reservation for Ultra Dense 5G Networks
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24671540.svg)](https://doi.org/10.5281/zenodo.24671540)
+
 Reference implementation, simulation sandbox, trained models and raw results for the manuscript
 
 > G. Arul Dalton and S. Marisargunam, "Deep Reinforcement Learning Enhanced Proactive Handover and Resource
@@ -184,6 +186,16 @@ If you use this code, please cite the paper (details to be updated after publica
   journal = {IETE Journal of Research},
   year    = {2026},
   note    = {Under review}
+}
+
+@software{phrdrl_code2026,
+  author    = {G. Arul Dalton and S. Marisargunam},
+  title     = {PHR-DRL: Deep Reinforcement Learning Enhanced Proactive Handover and Resource Reservation for Ultra Dense 5G Networks},
+  version   = {V1.4.0},
+  publisher = {Zenodo},
+  year      = {2026},
+  doi       = {10.5281/zenodo.24671540},
+  url       = {https://doi.org/10.5281/zenodo.24671540}
 }
 ```
 
